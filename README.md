@@ -28,6 +28,10 @@ The résumé is its own page: `resume/index.html`. Its print button also saves a
 2. Copy a project block in `assets/data.js`. Change every value, including `slug: "my-project"` and `image: "my-project"`.
 3. Copy a folder in `work/` and rename it to the slug. In its `index.html`, change `data-project`, the title, the description and the `og:` lines.
 
+## Add a site to "Built sites"
+
+Put the site in its own folder here, like `fallside/`. Then edit the `built-sites` project in `assets/data.js`: add it to `links`, add a screenshot to `shots`, and update the count in `line`, `stickers` and `result`. Fallside's beers, prices and events are in `fallside/source/content.mjs`. Run `node fallside/source/build.mjs` after changing them.
+
 ## Stickers
 
 `stickers: ["taco", "take 3"]` uses the drawing called `taco` from `assets/stickers.js` and makes a text label for anything else.
