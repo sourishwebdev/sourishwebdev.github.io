@@ -14,6 +14,8 @@ window.SITE = {
     "I’m a student. I build websites, hackathon apps, and a Roblox game with two friends.",
     "I’m also a business and microeconomics guy. I resell things online, with 150+ sales so far.",
   ],
+  // The little tags under your intro. Keep them short.
+  chips: ["ATL Finance Asst", "1600 SAT", "Fullstack Dev"],
   deckNote: "go on, flick it",
 
   // Friends to link. Their name turns into a link wherever a project's "role" mentions it.
