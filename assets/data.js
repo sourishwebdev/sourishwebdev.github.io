@@ -281,7 +281,7 @@ window.SITE = {
 
   /* ---------- Smaller things ---------- */
   archive: [
-    { title: "Focus check", year: "2026", line: "A quiz that starts over if you switch tabs.", image: "focus", url: "https://siteon-five.vercel.app" },
+    { title: "Focus Check", year: "2026", line: "A quiz that starts over if you switch tabs. It was a small part of a bigger project, a lockdown browser to stop cheating.", image: "focus", url: "https://siteon-five.vercel.app" },
     { title: "Flavorful Vibez", year: "2026", line: "A soul food menu that opens and closes by category. Practice design.", image: "flavorful", url: "flavorfulvibez/index.html" },
     { title: "Study prompt reader", year: "2026", line: "Searchable, works offline. The 20 prompts are by @k.buildsapps, the reader is mine.", image: "prompts", url: "https://claudeschool-seven.vercel.app" },
   ],
