@@ -60,7 +60,7 @@
     $("#pos").textContent = `${pad(now + 1)} / ${pad(P.length)}`;
     $("#caption").innerHTML = `<p class="meta">${esc(p.year)}</p><h2>${esc(p.title)}</h2>
       <p class="line">${esc(p.line)}</p><p class="role">${credit(p.role)}</p>
-      <div class="links">${p.live ? link("Try it", p.live, "btn main") : ""}
+      <div class="links">${p.live ? link(p.liveLabel || "Try it", p.live, "btn main") : ""}
       ${link(p.page.video ? "Watch it" : "Full story", page(p), p.live ? "btn" : "btn main")}${link("Code", p.code)}</div>`;
     [...list.children].forEach((li, i) => li.classList.toggle("now", i === now));
     $("#flip").textContent = flipped ? "Flip back" : "Flip for the story";

@@ -17,7 +17,7 @@
       <p class="meta">${esc(p.title)}, ${esc(p.year)}</p>
       <h1>${esc(g.question)}</h1>
       <div class="row"><p>${esc(g.problem)}</p><div><p>${esc(g.result)}</p>
-      <div class="links">${link("Try it", p.live, "btn main")}${link("Read the code", p.code)}${more}</div></div></div>
+      <div class="links">${link(p.liveLabel || "Try it", p.live, "btn main")}${link("Read the code", p.code)}${more}</div></div></div>
       ${hero}
     </div>
     <div class="paper"><div class="wrap case-body">

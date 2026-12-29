@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Red Front Pizza | Home of the COB, Troy and Clifton Park, NY</title>
+    <meta name="description" content="Red Front Pizza makes the COB, a cheese on bottom pizza with sauce on top. Italian dinners, wings and subs in Troy and Clifton Park, New York." />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#d9281c" />
+    <link rel="icon" href="img/logo.png" />
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <header class="sauce">
+      <div class="masthead">
+        <a class="brand" href="#top" id="top"><img src="img/logo.png" alt="Red Front Pizza, Home of the COB" width="256" height="133" /></a>
+        <nav><a href="#build">Build a pie</a><a href="#menu">Menu</a><a href="#shops">Locations</a></nav>
+      </div>
+      <div class="pitch">
+        <div>
+          <h1>Cheese on the bottom.<br />Sauce on top.</h1>
+          <p>We lay thick slices of mozzarella right on fresh homemade dough, then top it with our famous homemade sauce. That’s the COB.</p>
+          <p class="calls"><a href="tel:+15182729241"><b>Troy</b>518-272-9241</a><a href="tel:+15182807008"><b>Clifton Park</b>518-280-7008</a></p>
+        </div>
+        <svg id="hero-pie" viewBox="0 0 620 440" role="img" aria-label="A 24 cut sheet pan pizza with sauce on top of the cheese"></svg>
+      </div>
+      <svg class="drip" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V34C1400 34 1396 92 1362 92S1330 40 1290 40 1240 70 1206 70 1172 30 1120 30 1080 112 1040 112 1004 44 950 44 900 62 866 62 826 26 770 26 716 98 676 98 640 40 588 40 540 76 506 76 470 28 418 28 372 108 334 108 300 46 250 46 196 66 160 66 128 32 92 32 40 84 0 84Z" /></svg>
+    </header>
+
+    <main>
+      <section id="build" class="build">
+        <div class="board"><svg id="pie" viewBox="0 0 620 440" role="img" aria-label="Your pizza"></svg></div>
+        <form id="order" autocomplete="off">
+          <h2>Build a pie</h2>
+          <fieldset><legend>Shop</legend><div class="seg" id="shop-seg"></div></fieldset>
+          <fieldset><legend>Size</legend><div class="seg" id="size-seg"></div></fieldset>
+          <fieldset><legend>Style</legend><div class="seg" id="style-seg"></div></fieldset>
+          <fieldset><legend>Toppings, <span id="each"></span></legend><div class="chips" id="chips"></div></fieldset>
+          <div class="total"><output id="price" for="order"></output><p id="summary"></p><p id="cta"></p></div>
+        </form>
+      </section>
+
+      <section id="menu" class="menu">
+        <div class="menu-head"><h2 id="menu-title">Menu</h2><div class="seg" id="menu-seg" role="group" aria-label="Choose a shop"></div></div>
+        <div class="menu-body"><nav id="cats" aria-label="Menu sections"></nav><div id="sections"></div></div>
+        <noscript><p>Please turn on JavaScript to see the menu, or call Troy at 518-272-9241 or Clifton Park at 518-280-7008.</p></noscript>
+        <p class="fine">Prices can change with supplies. Please confirm when you order. Clifton Park delivers, with a $20 minimum and a delivery charge.</p>
+      </section>
+    </main>
+
+    <footer id="shops">
+      <h2>Two shops, one sauce</h2>
+      <div id="shop-cards"></div>
+      <p class="fine">Red Front Pizza. Our family invites your family.</p>
+      <p class="fine">Practice design by <a href="../">Sourish Arvapally</a>. This isn’t the restaurant’s official site.</p>
+    </footer>
+    <script src="menu.js"></script><script src="app.js"></script>
+  </body>
+</html>
