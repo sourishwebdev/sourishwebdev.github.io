@@ -6,7 +6,7 @@
   const pad = (n) => String(n).padStart(2, "0");
   const page = (p) => `work/${p.slug}/`;
 
-  $("#intro").innerHTML = `<h1>Hey, I’m ${esc(SITE.name)}.</h1><div id="play" class="play hand" hidden></div>` + SITE.intro.map((t) => `<p>${esc(t)}</p>`).join("")
+  $("#intro").innerHTML = `<h1>Hey, I’m ${esc(SITE.name)}.</h1>` + SITE.intro.map((t) => `<p>${esc(t)}</p>`).join("")
     + (SITE.chips?.length ? `<ul class="chips">${SITE.chips.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : "");
 
   /* ---------- build the cards ---------- */

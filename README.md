@@ -13,7 +13,7 @@ Edit **`assets/data.js`**. Everything on the home and project pages comes from i
 | Email, Discord, social links | `contact` |
 | Deck projects and their order | `projects` (first one shows first, keep three to five) |
 | Tags under your intro | `chips` |
-| The "punch my name" game | `assets/punch.js` (delete its line in `index.html` to turn it off) |
+| The black hole when you click your name | `assets/blackhole.js` (delete its line in `index.html` to turn it off) |
 | Smaller projects | `archive`, or add `small: true` to a project to move it out of the deck and keep its page |
 | Jobs, clubs, dates | `experience` (fill in `when` to show a date) |
 | Your photo and bio | `about` |
