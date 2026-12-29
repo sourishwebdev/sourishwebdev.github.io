@@ -278,12 +278,12 @@ window.SITE = {
 
   /* ---------- Experience. Fill in "when" to show dates. ---------- */
   experience: [
-    { when: "2024 to now", kind: "Co-founder", what: "Run a free economics bootcamp for students", where: "Co-founder and director, SavingSooner", more: "200+ students in 28 states so far, in person and on Zoom. 120 of them finished the full five days, and average quiz scores went from 72% to 91.5%.", project: "savingsooner", projectLabel: "See SavingSooner" },
+    { when: "2024 to now", kind: "Co-founder", what: "Run a free economics bootcamp for students", where: "Co-founder and director, SavingSooner", more: "210 students in 25 states so far, all on Zoom. 130 of them finished the full five days, and average quiz scores went from 72% to 91.5%.", project: "savingsooner", projectLabel: "See SavingSooner" },
     { when: "Ongoing", kind: "Hackathons", what: "Build apps with friends at online hackathons", where: "So far: WARP for Hackstead: Winterfest, Vouch for ConstructEd", more: "I was a developer on both. We’re pretty much always in the next one, so more are coming.", project: "warp", projectLabel: "See WARP" },
-    { when: "", kind: "Freelance", what: "Built websites for 8+ local businesses and restaurants", where: "My own client work", more: "I handle the scope, the build, the changes and the messages in between.", project: "taco-shop", projectLabel: "See a restaurant design" },
-    { when: "", kind: "Job", what: "Kept the books for a technology company", where: "Accounting and finance assistant, American Technology Labs", more: "500+ hours over about two years. 200+ invoices a year, plus monthly cash flow reports." },
-    { when: "", kind: "My business", what: "Ran an online resale business", where: "Founder", more: "150+ sales. I find the items, price them, list them and ship them." },
-    { when: "", kind: "School", what: "Keep track of the student council’s money", where: "Student council treasurer", more: "Appointed to go to the regional conference. I’m also in Key Club." },
+    { when: "", kind: "Freelance", what: "Built websites for 8+ local businesses and restaurants", where: "Founder, Sourish Web Design", more: "I handle the scope, the build, the changes and the messages in between.", project: "taco-shop", projectLabel: "See a restaurant design" },
+    { when: "", kind: "Job", what: "Keep the books for American Technology Labs", where: "Accounting and finance assistant", more: "I started as an intern. I do 200+ invoices a year and the cash flow reports, and I’ve cut errors by 16%." },
+    { when: "", kind: "My business", what: "Run an online resale business", where: "Founder", more: "150+ sales. I find the items, price them, list them and ship them." },
+    { when: "", kind: "School", what: "Plan pep rallies, Homecoming and prom", where: "Events Committee co-chair, Student Leadership Council", more: "I was treasurer before this. Ticket sales are up 8 to 10%, and the budget surplus grew by $30K+. I’m also in Key Club." },
   ],
 
   /* ---------- About ---------- */
