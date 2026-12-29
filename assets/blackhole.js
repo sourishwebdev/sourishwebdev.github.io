@@ -160,4 +160,5 @@
     frame();
   }
   nameEl.addEventListener("click", start);
+  UI.plays.break = { at: () => h1, go: start };
 })();

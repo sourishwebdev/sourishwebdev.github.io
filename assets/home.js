@@ -186,5 +186,10 @@
     ${o ? `<div class="side"><h3>${esc(o.title)}</h3><p>${esc(o.text)}</p><ul class="rules">${o.rules.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>
     ${o.project ? link("Watch the fight", `work/${o.project}/`) : ""}</div>` : ""}`;
 
+  // What the "Before you go" links do
+  const showStack = () => { if (view !== "stack") setView("stack"); return stack; };
+  UI.plays.flick = { at: showStack, go() { $("#next").focus({ preventScroll: true }); go(1); } };
+  UI.plays.flip = { at: showStack, go() { $("#flip").focus({ preventScroll: true }); if (!flipped) flip(); } };
+
   if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
 })();

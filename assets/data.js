@@ -21,6 +21,13 @@ window.SITE = {
   // Friends to link. Their name turns into a link wherever a project's "role" mentions it.
   people: { Sidney: "https://github.com/sxia123" },
 
+  // The "Before you go" links at the bottom right. "play" can be flick, flip or break.
+  goodbye: [
+    { label: "flick a card", play: "flick" },
+    { label: "read the back", play: "flip" },
+    { label: "break the site", play: "break" },
+  ],
+
   resume: "resume/",
 
   contact: {

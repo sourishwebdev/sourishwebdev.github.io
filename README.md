@@ -1,6 +1,6 @@
 # Sourish's portfolio
 
-Live at https://sourishwebdev.github.io. Plain HTML, CSS and JavaScript, so there's nothing to install or build. Push to `main` and GitHub Pages updates.
+Live at https://sourish.app. Plain HTML, CSS and JavaScript, so there's nothing to install or build. Push to `main` and GitHub Pages updates.
 
 ## Change words, links or projects
 
@@ -13,7 +13,9 @@ Edit **`assets/data.js`**. Everything on the home and project pages comes from i
 | Email, Discord, social links | `contact` |
 | Deck projects and their order | `projects` (first one shows first, keep three to five) |
 | Tags under your intro | `chips` |
-| The black hole when you click your name | `assets/blackhole.js` (delete its line in `index.html` to turn it off) |
+| The black hole when you click your name | `assets/blackhole.js` (delete its line in `index.html` and "break the site" in `goodbye` to turn it off) |
+| "Before you go" links in the footer | `goodbye` |
+| Light and dark colours | the top of `assets/site.css` |
 | Smaller projects | `archive`, or add `small: true` to a project to move it out of the deck and keep its page |
 | Jobs, clubs, dates | `experience` (fill in `when` to show a date) |
 | Your photo and bio | `about` |
