@@ -16,6 +16,9 @@ window.SITE = {
   ],
   deckNote: "go on, flick it",
 
+  // Friends to link. Their name turns into a link wherever a project's "role" mentions it.
+  people: { Sidney: "https://github.com/sxia123" },
+
   resume: "resume/",
 
   contact: {
@@ -36,7 +39,7 @@ window.SITE = {
       title: "WARP",
       year: "2026",
       line: "A winter storm map that shows which roads ice first and how much salt they need.",
-      role: "Developer on a team of three.",
+      role: "Developer. Made with Sidney and Tanzim.",
       image: "warp",
       alt: "WARP checking a drive from Lake Placid to Plattsburgh. The route goes from red to yellow to green, with risky stretches listed on the left",
       note: "same drive, three colors. the start is the scary part.",

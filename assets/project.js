@@ -1,11 +1,11 @@
 (function () {
-  const { esc, link, img, root } = UI;
+  const { esc, link, img, root, credit } = UI;
   const P = SITE.projects;
   const i = P.findIndex((p) => p.slug === document.body.dataset.project);
   const p = P[i], g = p.page;
   sessionStorage.setItem("card", p.slug);
   const fig = (s, cls) => `<figure class="photo-print ${cls || ""}">${img(s.img, s.alt, 'loading="lazy"')}<figcaption>${esc(s.cap)}</figcaption></figure>`;
-  const part = (label, title, text, extra) => `<section class="case-row"><h2>${label}</h2><div>${title ? `<h3>${esc(title)}</h3>` : ""}<p>${esc(text)}</p>${extra || ""}</div></section>`;
+  const part = (label, title, text, extra) => `<section class="case-row"><h2>${label}</h2><div>${title ? `<h3>${esc(title)}</h3>` : ""}<p>${credit(text)}</p>${extra || ""}</div></section>`;
   const hero = g.video
     ? `<figure class="hero-shot photo-print"><video controls muted playsinline preload="metadata" poster="${root}assets/img/${g.video.poster}.webp" src="${root}assets/img/${g.video.src}" aria-label="${esc(p.alt)}"></video><figcaption>${esc(g.video.cap)}</figcaption></figure>`
     : `<figure class="hero-shot photo-print">${img(p.image, p.alt, 'fetchpriority="high"')}<figcaption>${esc(p.note)}</figcaption></figure>`;

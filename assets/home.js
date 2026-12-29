@@ -1,12 +1,12 @@
 (function () {
-  const { esc, link, img } = UI;
+  const { esc, link, img, credit } = UI;
   const $ = (s, el = document) => el.querySelector(s);
   const P = SITE.projects.filter((p) => !p.small);
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
   const pad = (n) => String(n).padStart(2, "0");
   const page = (p) => `work/${p.slug}/`;
 
-  $("#intro").innerHTML = `<h1>Hey, I’m ${esc(SITE.name)}</h1>` + SITE.intro.map((t) => `<p>${esc(t)}</p>`).join("");
+  $("#intro").innerHTML = `<h1>Hey, I’m ${esc(SITE.name)}.</h1>` + SITE.intro.map((t) => `<p>${esc(t)}</p>`).join("");
 
   /* ---------- build the cards ---------- */
   const sticker = (s) => STICKERS[s]
@@ -58,7 +58,7 @@
     sessionStorage.setItem("card", p.slug);
     $("#pos").textContent = `${pad(now + 1)} / ${pad(P.length)}`;
     $("#caption").innerHTML = `<p class="meta">${esc(p.year)}</p><h2>${esc(p.title)}</h2>
-      <p class="line">${esc(p.line)}</p><p class="role">${esc(p.role)}</p>
+      <p class="line">${esc(p.line)}</p><p class="role">${credit(p.role)}</p>
       <div class="links">${p.live ? link("Try it", p.live, "btn main") : ""}
       ${link(p.page.video ? "Watch it" : "Full story", page(p), p.live ? "btn" : "btn main")}${link("Code", p.code)}</div>`;
     [...list.children].forEach((li, i) => li.classList.toggle("now", i === now));

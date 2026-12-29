@@ -37,5 +37,7 @@
     });
   }
   document.querySelector("#foot").innerHTML = `<div class="wrap"><span>© ${new Date().getFullYear()} ${esc(SITE.name)}</span><span>Built with plain HTML, CSS and JavaScript</span></div>`;
-  window.UI = { root, esc, link, img };
+  // Escapes the text, then links any friend listed in SITE.people
+  const credit = (text) => Object.entries(SITE.people || {}).reduce((s, [name, url]) => s.replace(name, link(name, url, "person")), esc(text));
+  window.UI = { root, esc, link, img, credit };
 })();
