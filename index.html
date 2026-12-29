@@ -1,255 +1,62 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="light dark" />
-    <title>sourish — freelancer dev</title>
-    <meta
-      name="description"
-      content="simple portfolio for a 16 year old freelancer developer"
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <div class="bg" aria-hidden="true"></div>
-
-    <main class="wrap">
-      <header class="top">
-        <div class="brand">
-          <div class="dot" aria-hidden="true"></div>
-          <span class="name">sourish</span>
-        </div>
-
-        <div class="top-actions">
-          <button
-            class="btn btn-icon"
-            id="openSettings"
-            type="button"
-            aria-label="settings"
-            title="settings"
-          >
-            <svg class="icon-gear" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path
-                fill="currentColor"
-                d="M19.14 12.94c.04-.31.06-.63.06-.94 0-.31-.02-.63-.06-.94l2.03-1.58a.5.5 0 0 0 .12-.61l-1.92-3.32a.5.5 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.5.5 0 0 0-.47-.41h-3.84a.5.5 0 0 0-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.5.5 0 0 0-.59.22L2.74 8.87a.5.5 0 0 0 .12.61l2.03 1.58c-.04.31-.06.63-.06.94s.02.63.06.94l-2.03 1.58a.5.5 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.03.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6a3.6 3.6 0 1 1 0-7.2 3.6 3.6 0 0 1 0 7.2z"
-              />
-            </svg>
-          </button>
-          <button class="btn btn-primary" id="openProjects" type="button">
-            my projects
-          </button>
-        </div>
-      </header>
-
-      <section class="hero" aria-label="intro">
-        <p class="kicker">freelancer developer · 15</p>
-        <h1>
-          i build clean sites, modern designs, and simple systems that just work.
-        </h1>
-        <p class="sub">
-          easy access, easy communication, fast updates — i keep it straightforward
-          and responsive.
-        </p>
-
-        <div class="chips" aria-label="languages">
-          <span class="chip">html</span>
-          <span class="chip">css</span>
-          <span class="chip">js</span>
-          <span class="chip">lua</span>
-          <span class="chip">python</span>
-          <span class="chip">java</span>
-        </div>
-      </section>
-
-      <section class="grid" aria-label="services and info">
-        <article class="card">
-          <h2>services</h2>
-          <ul class="list">
-            <li>web hosting</li>
-            <li>web development</li>
-            <li>web design</li>
-          </ul>
-        </article>
-
-        <article class="card">
-          <h2>how i work</h2>
-          <ul class="list">
-            <li>quick replies + clear timelines</li>
-            <li>simple, sleek, mobile-first</li>
-            <li>no overcomplication</li>
-          </ul>
-        </article>
-
-        <article class="card">
-          <h2>availability</h2>
-          <p class="muted">
-            open for small to medium projects. if you want something clean and
-            modern, i’m your guy.
-          </p>
-        </article>
-      </section>
-
-      <footer class="footer">
-        <div class="footer-left">
-          <span class="muted">© <span id="year"></span> sourish</span>
-          <span class="sep" aria-hidden="true">·</span>
-          <span class="muted">built simple</span>
-        </div>
-
-        <div class="footer-right" aria-label="social links">
-          <a
-            class="icon-btn"
-            href="https://www.instagram.com/sourisharva/"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="instagram"
-            title="instagram"
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path
-                fill="currentColor"
-                d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9A5.5 5.5 0 0 1 16.5 22h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.75-2.35a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2Z"
-              />
-            </svg>
-          </a>
-
-          <button
-            class="icon-btn"
-            type="button"
-            id="copyDiscord"
-            aria-label="copy discord username"
-            title="copy discord: sourishh"
-          >
-            <img class="icon-img" src="./image.png" alt="" aria-hidden="true" />
-          </button>
-
-          <a
-            class="icon-btn"
-            href="https://github.com/sourpatchkidsLS"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="github"
-            title="github"
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path
-                fill="currentColor"
-                d="M12 .7a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.2-1.2-1.5-1.2-1.5-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.7 1.2 3.3.9.1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.4 1.1-3.2-.1-.3-.5-1.5.1-3.1 0 0 .9-.3 3.2 1.1a11 11 0 0 1 5.8 0c2.3-1.4 3.2-1.1 3.2-1.1.6 1.6.2 2.8.1 3.1.7.8 1.1 1.9 1.1 3.2 0 4.5-2.7 5.5-5.3 5.8.4.3.8 1 .8 2.1v3.1c0 .3.2.7.8.6A12 12 0 0 0 12 .7Z"
-              />
-            </svg>
-          </a>
-        </div>
-      </footer>
-    </main>
-
-    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" aria-hidden="true">
-      username copied
-    </div>
-
-    <div class="modal" id="projectsModal" role="dialog" aria-modal="true" aria-hidden="true">
-      <div class="modal-backdrop" data-close="true" aria-hidden="true"></div>
-
-      <div class="modal-panel" role="document" aria-label="projects">
-        <div class="modal-top">
-          <div class="modal-title">
-            <span class="pill">projects</span>
-            <span class="muted">a few things i’ve shipped</span>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sourish: websites, an alarm app and fight scenes</title>
+  <meta name="description" content="I'm Sourish, a student who builds websites, an alarm app and a Roblox game. Flick through the projects and try them.">
+  <meta property="og:title" content="Sourish">
+  <meta property="og:description" content="A student who builds websites, an alarm app and a Roblox game.">
+  <meta property="og:image" content="https://sourishwebdev.github.io/assets/img/share.jpg">
+  <meta property="og:url" content="https://sourishwebdev.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0f0f0e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='4' width='20' height='22' rx='2' fill='%232f5bff' transform='rotate(9 17 15)'/%3E%3Crect x='4' y='5' width='20' height='23' rx='2' fill='%23fbf8f1'/%3E%3Crect x='7' y='8' width='14' height='12' fill='%230f0f0e'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Familjen+Grotesk:wght@400..700&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head" id="head"></header>
+  <main id="main">
+    <section class="wrap first" id="work" aria-label="Projects">
+      <div class="intro" id="intro"></div>
+      <div class="deck" role="group" aria-label="Project cards. Use the left and right arrow keys to move.">
+        <div class="bar" id="bar">
+          <div class="switch" id="switch" role="group" aria-label="View">
+            <button type="button" data-view="stack" aria-pressed="true">Stack</button><button type="button" data-view="list" aria-pressed="false">List</button>
           </div>
-          <button class="btn btn-ghost" id="closeProjects" type="button">
-            close
-          </button>
+          <div class="steps" id="steps">
+            <span class="pos" id="pos"></span>
+            <button type="button" id="prev" aria-label="Previous project"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 3L5 9l6 6"/></svg></button>
+            <button type="button" id="next" aria-label="Next project"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 3l6 6-6 6"/></svg></button>
+          </div>
         </div>
-
-        <div class="projects">
-          <a class="proj" href="https://atl.rnetcloud.com" target="_blank" rel="noreferrer">
-            <span class="proj-name">atl website</span>
-            <span class="proj-meta">live link</span>
-          </a>
-
-          <a class="proj" href="./files/index.html" target="_blank" rel="noreferrer">
-            <span class="proj-name">website template 1</span>
-            <span class="proj-meta">unreleased · local</span>
-          </a>
-
-          <a class="proj" href="./projects/index.html" target="_blank" rel="noreferrer">
-            <span class="proj-name">website template 2</span>
-            <span class="proj-meta">unreleased · local</span>
-          </a>
-
-          <a class="proj" href="./flavorfulvibez/index.html" target="_blank" rel="noreferrer">
-            <span class="proj-name">website template 3</span>
-            <span class="proj-meta">unreleased · local</span>
-          </a>
-
-          <a class="proj" href="./tacos%20n%20stuff/index.html" target="_blank" rel="noreferrer">
-            <span class="proj-name">restaurant website v1</span>
-            <span class="proj-meta">local</span>
-          </a>
-
-          <a
-            class="proj"
-            href="https://sourpatchkidsls.github.io"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <span class="proj-name">og website</span>
-            <span class="proj-meta">first ever project</span>
-          </a>
+        <div id="stackView">
+          <div class="stack" id="stack"></div>
+          <div class="under">
+            <span class="nudge" id="nudge" aria-hidden="true"><svg viewBox="0 0 50 36" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"><path d="M46 32C30 35 14 27 11 7M4 14l7-9 8 7"/></svg><span class="hand" id="nudgeText"></span></span>
+            <button type="button" class="btn" id="flip">Flip for the story</button>
+          </div>
         </div>
-
-        <div class="modal-hint">
-          <span class="muted">tip: press esc to close</span>
-        </div>
+        <ul class="list" id="list" hidden></ul>
+        <p class="sr" id="say" role="status"></p>
       </div>
+      <div class="caption" id="caption"></div>
+    </section>
+    <section class="wrap" id="archive"><div class="archive"><h2>Smaller things</h2><ul class="list" id="archiveList"></ul></div></section>
+    <div class="paper">
+      <section class="wrap exp" id="experience"><h2>Experience</h2><ol id="expList"></ol><div class="links" id="expLinks"></div></section>
+      <div class="wrap"><section class="about" id="about"></section></div>
     </div>
-
-    <div class="modal" id="settingsModal" role="dialog" aria-modal="true" aria-hidden="true">
-      <div class="modal-backdrop" data-close="true" aria-hidden="true"></div>
-
-      <div class="modal-panel" role="document" aria-label="settings">
-        <div class="modal-top">
-          <div class="modal-title">
-            <span class="pill">settings</span>
-            <span class="muted">tweak the vibe</span>
-          </div>
-          <button class="btn btn-ghost" id="closeSettings" type="button">
-            close
-          </button>
-        </div>
-
-        <div class="settings-body">
-          <label class="theme-label" for="themeHue">
-            <span class="theme-label-text">accent color</span>
-            <span class="muted theme-label-hint">slides the whole color theme</span>
-          </label>
-          <div class="theme-slider-row">
-            <input
-              class="theme-range"
-              id="themeHue"
-              type="range"
-              min="0"
-              max="360"
-              value="210"
-              aria-valuemin="0"
-              aria-valuemax="360"
-            />
-            <span class="theme-swatch" aria-hidden="true"></span>
-          </div>
-        </div>
-
-        <div class="modal-hint">
-          <span class="muted">tip: press esc to close</span>
-        </div>
-      </div>
-    </div>
-
-    <script src="./script.js"></script>
-  </body>
+    <section class="contact" id="contact"></section>
+    <noscript><div class="wrap"><p>This page needs JavaScript for the cards. The projects: <a href="https://savingsooner.vercel.app">SavingSooner</a>, <a href="https://dawn-website-theta.vercel.app">Dawn</a>, <a href="https://groundworks-lemon.vercel.app">Groundworks Studio</a>. You can also open <a href="resume/">my résumé</a>.</p></div></noscript>
+  </main>
+  <footer class="foot" id="foot"></footer>
+  <script src="assets/data.js"></script>
+  <script src="assets/stickers.js"></script>
+  <script src="assets/shared.js"></script>
+  <script src="assets/home.js"></script>
+</body>
 </html>
