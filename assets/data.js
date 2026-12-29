@@ -11,8 +11,8 @@ window.SITE = {
   accent: "#2f5bff", // the one accent colour. Change it here and the whole site follows.
 
   intro: [
-    "I’m a student. I build websites, an alarm app, and a Roblox game with two friends.",
-    "Away from the code I buy and resell things online. 150+ sales so far.",
+    "I’m a student. I build websites, hackathon apps, and a Roblox game with two friends.",
+    "I’m also a business and microeconomics guy. I resell things online, with 150+ sales so far.",
   ],
   deckNote: "go on, flick it",
 
@@ -28,8 +28,87 @@ window.SITE = {
     ],
   },
 
-  /* ---------- The deck. Three to five projects, best one first. ---------- */
+  /* ---------- The deck. Three to five projects, best one first.
+     Add "small: true" to move one down to "Smaller things". ---------- */
   projects: [
+    {
+      slug: "warp",
+      title: "WARP",
+      year: "2026",
+      line: "A winter storm map that shows which roads ice first and how much salt they need.",
+      role: "Developer on a team of three.",
+      image: "warp",
+      alt: "WARP checking a drive from Lake Placid to Plattsburgh. The route goes from red to yellow to green, with risky stretches listed on the left",
+      note: "same drive, three colors. the start is the scary part.",
+      stickers: ["ice", "33 sensors"],
+      live: "https://hackstead-winterfest.vercel.app",
+      code: "https://github.com/sxia123/Hackstead-Winterfest",
+      story: {
+        first: "WARP kept telling big cities they needed “0 lb” of salt. It was right for that hour, but it looked broken.",
+        changed: "Now it says when the roads will need salt, and one tap jumps you to that hour.",
+        note: "A correct answer that looks wrong is still a bug.",
+      },
+      page: {
+        question: "Which road ices first?",
+        problem: "In a storm, road crews have a few trucks and only so much salt, and every road freezes at a different time. Drivers have the same problem from the other side: they need to know which part of the trip is bad.",
+        result: "WARP covers towns across the US and Canada. Drivers check a route and see the risky stretches. Crews see every road in town, the salt each one needs and how many truckloads that is. We made it for Hackstead: Winterfest.",
+        early: {
+          title: "The number that looked broken",
+          text: "Open a big city before a storm and WARP often said it needed 0 lb of salt. That was true for the hour on screen, but it looked like the app had failed. I added a note that finds the worst hour coming up and a button that takes you there.",
+        },
+        tradeoff: {
+          title: "Saved roads, live weather",
+          text: "Road maps come from free public servers that sometimes hang. For the demo towns I saved the road maps ahead of time, so they open right away. Those roads can go slightly out of date, but the weather on top of them is always live.",
+        },
+        role: "I was a developer on WARP, on a team of three with Sidney and Tanzim. We used Claude as a coding assistant.",
+        learned: "Check it against the real world. We compared WARP with 33 road sensors over 9,209 winter hours, and it was typically within 2.7°F. Then we replayed a real ice storm in Montréal and it only flagged 6 of the 16 hours of freezing rain, because the forecast it relied on was wrong too. Both results are in the app.",
+        shots: [
+          { img: "warp-crew", alt: "Crew mode in Lake Placid with every road colored by risk and a 4.1 ton salt total", cap: "Crew mode in Lake Placid. The whole village needs about one truckload, 4.1 tons." },
+          { img: "warp-bridge", alt: "Close-up of a bridge on South Main Street with air at 23 degrees and pavement at 20", cap: "Tap a bridge and it tells you why. The air is 23°F, but the road is already at 20°F." },
+        ],
+        links: [
+          { label: "Watch the demo", url: "https://www.youtube.com/watch?v=SdY8PCgu65Y" },
+          { label: "Devpost", url: "https://devpost.com/software/warp-winter-alerts-road-planner" },
+        ],
+      },
+    },
+    {
+      slug: "vouch",
+      title: "Vouch",
+      year: "2026",
+      line: "A study app that feels like posting. You show what you learned and friends vouch for it.",
+      role: "Developer. Made with Sidney.",
+      image: "vouch",
+      alt: "Vouch home feed with a study post about price ceilings, a squad leaderboard and friends who are studying live",
+      note: "if it sounds fake, your friends call cap.",
+      stickers: ["cap", "hackathon"],
+      live: "https://vouch-lac.vercel.app",
+      code: "",
+      story: {
+        first: "I’m not a big studier. But I do like posting, and I like when people go “wow, he did that.”",
+        changed: "So Vouch turns a study session into a post. The timer isn’t enough. You explain one thing you learned.",
+        note: "I tried to cheat it. Total nonsense got through, so that’s what gets fixed next.",
+      },
+      page: {
+        question: "What if studying felt like posting?",
+        problem: "Study apps count hours. You can leave a timer running all night and win. Someone who studies for 40 minutes and can explain it ends up near the bottom.",
+        result: "In Vouch you pick one task, do a focus block, then post proof of what you learned. Friends vouch for it or call cap. Points stop after a daily limit, so all-nighters don’t win. We made it for ConstructEd 2026. The demo has a made-up squad you can play with, no account needed.",
+        early: {
+          title: "Then I tried to cheat",
+          text: "On December 28 I tested the live site with answers written to fool it. It accepted all 8 real ones, but it only caught 2 of 5 lazy ones, and all 7 nonsense answers got through. The AI check wasn’t running, and the backup only looks at how much you write, not whether it makes sense.",
+        },
+        tradeoff: {
+          title: "No webcam, so some fakes get through",
+          text: "The easy way to stop cheating is to record people while they study. We didn’t want that. Vouch asks for one small piece of proof and lets your friends judge it. That’s a lot less creepy, and it means the check has to get better.",
+        },
+        role: "I was a developer on Vouch, which I made with Sidney. We used AI tools, including Claude, for testing and the write-up.",
+        learned: "Whatever you give points for is what people will do. In our simulation, 14 steady hours over a week scored 1,300 and 28 crammed hours scored 780, which is what we wanted. It also showed you could farm points with one-minute sessions, which we didn’t.",
+        shots: [
+          { img: "vouch-proof", alt: "Proof screen where a student explains why a price ceiling causes a shortage", cap: "The proof step. You explain it in your own words, or you earn less." },
+          { img: "vouch-tests", alt: "Test results: 14 hours over 7 days scores 1,300, 28 hours over 2 days scores 780, and nonsense got through", cap: "From the demo video. We left the bad result in on purpose." },
+        ],
+      },
+    },
     {
       slug: "savingsooner",
       title: "SavingSooner",
@@ -64,44 +143,6 @@ window.SITE = {
         shots: [
           { img: "savingsooner-curriculum", alt: "Curriculum section with two cards, Microeconomics and Business models", cap: "The curriculum is long, so each card stays short until you open it." },
           { img: "savingsooner-phone", alt: "SavingSooner on a phone, with the rotating word on its own line", cap: "On a phone the moving word gets its own line. This is the part that used to slide sideways.", tall: true },
-        ],
-      },
-    },
-    {
-      slug: "ringfall",
-      title: "Ringfall",
-      year: "2026",
-      line: "A 25-second fight between two blocky fighters, animated entirely in code.",
-      role: "I directed it: style, timing notes, and what to fix.",
-      image: "ringfall",
-      alt: "Two blocky fighters clash inside a ruined observatory, sparks flying between a glowing spear and a giant lava fist",
-      note: "both of them freeze for a split second here. that’s the trick.",
-      stickers: ["burst", "no Blender"],
-      live: "",
-      code: "",
-      story: {
-        first: "In an earlier Roblox fight you often couldn’t see who was hitting who. An arm was always in front of the camera.",
-        changed: "We moved the cameras, not the animation. Faces on screen went from about 42% of the time to 89%.",
-        note: "Most weak fights are just hard to read.",
-      },
-      page: {
-        question: "What makes a punch look heavy?",
-        problem: "Blocky Roblox-style characters can’t bend their elbows or knees. If the timing and the camera aren’t right, a fight between them looks like two puppets waving.",
-        result: "Ringfall is a 25-second fight with no animation software behind it. Every pose, camera move and hit is a number on a timeline, drawn with three.js.",
-        video: { src: "ringfall-clip.mp4", poster: "ringfall", cap: "Ten seconds from the middle, no sound. Watch the bodies stop for a moment when something lands." },
-        early: {
-          title: "The fight nobody could follow",
-          text: "Before this there was a 45-second fight inside a helicopter, in an older Roblox game. The moves were fine but the cameras weren’t. Thirty-five shots got re-aimed and thirteen hits got a short freeze. Not one pose was touched, and faces went from visible about 42% of the time to 89%.",
-        },
-        tradeoff: {
-          title: "Leaving a quarter of it quiet",
-          text: "It’s tempting to fill all 25 seconds with hits. About a quarter of Ringfall is calm instead: the wide opening, the landing, one close-up of each face. The big hits only feel big because of the quiet parts.",
-        },
-        role: "I set the style, wrote timing notes and decided what still looked wrong. Claude wrote the pose, camera and effects code from that. The character body meshes come from dillydog580’s R6 rig.",
-        learned: "Freeze the bodies, never the camera. If everything stops at once it looks like lag. That rule carried over to the Roblox game I’m making now.",
-        shots: [
-          { img: "ringfall-wide", alt: "Wide view of the round stone arena under broken metal rings", cap: "The first shot. The fighters are tiny on purpose, so you learn the place before the fight." },
-          { img: "ringfall-face", alt: "Close-up of one fighter with white hair and orange goggles", cap: "One second of calm before the finisher." },
         ],
       },
     },
@@ -184,6 +225,7 @@ window.SITE = {
     },
     {
       slug: "groundworks",
+      small: true, // shows under "Smaller things" instead of in the deck
       title: "Groundworks Studio",
       year: "2026",
       line: "Free websites for nonprofits, with four demo sites to show the idea.",
@@ -231,6 +273,7 @@ window.SITE = {
 
   /* ---------- Experience. Fill in "when" to show dates. ---------- */
   experience: [
+    { when: "Dec 2026", kind: "Hackathons", what: "Built two apps with friends for online hackathons", where: "WARP for Hackstead: Winterfest, Vouch for ConstructEd", more: "I was a developer on both.", project: "warp", projectLabel: "See WARP" },
     { when: "", kind: "Freelance", what: "Built websites for 8+ local businesses and restaurants", where: "My own client work", more: "I handle the scope, the build, the changes and the messages in between.", project: "taco-shop", projectLabel: "See a restaurant design" },
     { when: "", kind: "Job", what: "Kept the books for a technology company", where: "Accounting and finance assistant, American Technology Labs", more: "500+ hours over about two years. 200+ invoices a year, plus monthly cash flow reports." },
     { when: "", kind: "My business", what: "Ran an online resale business", where: "Founder", more: "150+ sales. I find the items, price them, list them and ship them." },
@@ -241,7 +284,9 @@ window.SITE = {
   about: {
     text: [
       "I like taking something from a rough idea to a link I can send people. Mostly that means websites: designing them, building them and getting them online.",
-      "I write HTML, CSS, JavaScript and Lua the most, and I’ve used Python and Java. I use AI coding tools like Cursor and Claude, and I say so on the projects where they did a lot of the work.",
+      "I love business, and microeconomics is my favorite part of it. Reselling is where I get to try it out: what to buy, what to charge, and when to drop the price.",
+      "I use TypeScript, JavaScript, PHP and SQL, plus HTML and CSS. For Roblox I write Luau and animate in Blender. I’ve also used Python and Java.",
+      "I build with AI too: ChatGPT, Claude, Gemini and Cursor. I say so on the projects where they did a lot of the work.",
     ],
     photo: "",     // TO ADD: put a photo in assets/img and write its file name here, like "me.webp"
     photoAlt: "",
@@ -253,7 +298,6 @@ window.SITE = {
         "Keep the camera moving during the freeze, or it looks like lag.",
         "Don’t trust the average. Our dragon froze the game for 123 ms and the average still said 59.7 fps.",
       ],
-      project: "ringfall",
     },
   },
 };

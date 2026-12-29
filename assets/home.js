@@ -1,7 +1,7 @@
 (function () {
   const { esc, link, img } = UI;
   const $ = (s, el = document) => el.querySelector(s);
-  const P = SITE.projects;
+  const P = SITE.projects.filter((p) => !p.small);
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
   const pad = (n) => String(n).padStart(2, "0");
   const page = (p) => `work/${p.slug}/`;
@@ -166,12 +166,13 @@
   cards.forEach((c) => c.classList.remove("jump"));
 
   /* ---------- the rest of the page ---------- */
-  if (SITE.archive.length) $("#archiveList").innerHTML = SITE.archive.map((a) => row(a, a.url)).join("");
+  const small = SITE.projects.filter((p) => p.small).map((p) => row(p, page(p))).concat(SITE.archive.map((a) => row(a, a.url)));
+  if (small.length) $("#archiveList").innerHTML = small.join("");
   else $("#archive").hidden = true;
 
   if (SITE.experience.length) {
     $("#expList").innerHTML = SITE.experience.map((x) => {
-      const p = P.find((q) => q.slug === x.project);
+      const p = SITE.projects.find((q) => q.slug === x.project);
       return `<li><span class="when">${esc(x.when || x.kind)}</span><div><h3>${esc(x.what)}</h3><p class="where">${esc(x.where)}</p></div>
       <div class="more"><p>${esc(x.more)}</p>${p ? link(x.projectLabel || p.title, page(p)) : ""}</div></li>`;
     }).join("");

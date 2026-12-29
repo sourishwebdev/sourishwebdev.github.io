@@ -12,7 +12,7 @@ Edit **`assets/data.js`**. Everything on the home and project pages comes from i
 | The accent colour | `accent` |
 | Email, Discord, social links | `contact` |
 | Deck projects and their order | `projects` (first one shows first, keep three to five) |
-| Smaller projects | `archive` |
+| Smaller projects | `archive`, or add `small: true` to a project to move it out of the deck and keep its page |
 | Jobs, clubs, dates | `experience` (fill in `when` to show a date) |
 | Your photo and bio | `about` |
 
