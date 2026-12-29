@@ -119,7 +119,7 @@ window.SITE = {
       title: "SavingSooner",
       year: "2026",
       line: "A summer economics bootcamp, and the site students use to find it.",
-      role: "I designed and built the site.",
+      role: "Co-founder. I also designed and built the site.",
       image: "savingsooner",
       alt: "SavingSooner home page. Headline: Students don’t just study markets. They create them.",
       note: "the word in the box keeps changing. it broke the phone layout.",
@@ -143,7 +143,7 @@ window.SITE = {
           title: "One moving word, one broken phone layout",
           text: "The word in the blue box rotates. To stop the headline jumping, the page measures every word first, in a hidden row. That row was wider than a phone, so the whole page slid sideways. I kept the effect and stacked the hidden words on top of each other instead.",
         },
-        role: "Design, writing and code for the site. Built with Next.js and TypeScript, with Cursor as my coding assistant.",
+        role: "I co-founded SavingSooner and help run it. I also did the design, writing and code for the site. Built with Next.js and TypeScript, with Cursor as my coding assistant.",
         learned: "Something you can’t see can still break the layout. Now I check a real phone width before I call a page done.",
         shots: [
           { img: "savingsooner-curriculum", alt: "Curriculum section with two cards, Microeconomics and Business models", cap: "The curriculum is long, so each card stays short until you open it." },
@@ -278,6 +278,7 @@ window.SITE = {
 
   /* ---------- Experience. Fill in "when" to show dates. ---------- */
   experience: [
+    { when: "2024 to now", kind: "Co-founder", what: "Run a free economics bootcamp for students", where: "Co-founder and director, SavingSooner", more: "200+ students in 28 states so far, in person and on Zoom. 120 of them finished the full five days, and average quiz scores went from 72% to 91.5%.", project: "savingsooner", projectLabel: "See SavingSooner" },
     { when: "Dec 2026", kind: "Hackathons", what: "Built two apps with friends for online hackathons", where: "WARP for Hackstead: Winterfest, Vouch for ConstructEd", more: "I was a developer on both.", project: "warp", projectLabel: "See WARP" },
     { when: "", kind: "Freelance", what: "Built websites for 8+ local businesses and restaurants", where: "My own client work", more: "I handle the scope, the build, the changes and the messages in between.", project: "taco-shop", projectLabel: "See a restaurant design" },
     { when: "", kind: "Job", what: "Kept the books for a technology company", where: "Accounting and finance assistant, American Technology Labs", more: "500+ hours over about two years. 200+ invoices a year, plus monthly cash flow reports." },
